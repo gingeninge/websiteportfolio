@@ -37,3 +37,22 @@ while (i < amount) {
   rainContainer.appendChild(drop);
   i++;
 }
+(function () {
+  const AMOUNT = 100;
+  const rain = document.createElement("div");
+  rain.className = "rain";
+  rain.setAttribute("aria-hidden", "true");
+
+  for (let i = 0; i < AMOUNT; i++) {
+    const drop = document.createElement("i");
+    drop.style.width = Math.random() * 5 + "px";
+    drop.style.left = Math.floor(Math.random() * window.innerWidth) + "px";
+    drop.style.animationDelay = Math.random() * -20 + "s";
+    drop.style.animationDuration = 5 + Math.random() * 15 + "s";
+    drop.style.background = "linear-gradient(transparent, #d8f3d7)";
+    drop.style.opacity = Math.random() + 0.2;
+    rain.appendChild(drop);
+  }
+
+  document.body.prepend(rain);
+})();

@@ -1,387 +1,63 @@
-                        /*CSS (Rain effect Dev) 1 june 2024 https://dev.to/j471n/colorful-rain-with-js-514j*/
-* 
-{
-    margin: 0;
-    padding: 0;
-  }
-  
-  .rain-container {
-    position: relative;
-    background: #000;
-    width: 100vw;
-    height: 150vh;
-    overflow: hidden;
-  }
-  
-  i {
-    position: absolute;
-    height: 120px;
-    border-radius: 0 0 999px 999px;
-    animation: animate 5s linear infinite;
-  }
-  
-  @keyframes animate {
-    0% {
-      transform: translateY(-120px);
-    }
-    100% {
-      transform: translateY(calc(100vh + 120px));
-    }
-  }
-                                /*title text styiling*/
-  h2
-  {
-    text-wrap: wrap; 
-    color: antiquewhite;
-    font-family: "Oswald", 'Courier New', Courier, monospace;
-  }
-
-                              /*normal text styiling*/
-h3
-{
-  text-wrap: wrap;
+/* Rain effect: https://dev.to/j471n/colorful-rain-with-js-514j */
+body {
+  background: #000;
   color: antiquewhite;
-  font-family: "Oswald", 'Courier New', Courier, monospace;
+  font-family: "Oswald", "Courier New", Courier, monospace;
+  min-height: 100vh;
 }
-            /*container for carousel*/
-.con
-{
-  width: 75vw;
-  height: 75vh;
-  margin-left: 13vw;
-}
-                      /*image styling for projects page*/
-.cultimg
-{
-width: 25vw;
-height: 30vh;
 
-}
-#bughunter
-{
-  height: 98vh;
-  width: 25vw;
-}
-#themaze
-{
-  height: 98vh;
-  width: 25vw;
-}
- 
-                      /*image styling for additional work*/
-  #cat1
-  {
-   width: 20vw;
-   height: 25vh;
-   position: relative;
-  }
-  #fire
-  {
-    width: 25vw;
-    height: 25vh;
-    position: relative;
-  }
-  #cat2
-  {
-    width: 20vw;
-    height: 25vh;
-    position: relative;
-  }
-  #couch
-  {
-    width: 25vw;
-    height: 40vh;
-    position: relative;
-  }
-  #character
-  {
-    width: 25vw;
-    height: 35vh;
-    position: relative;
-  }
-  #trial
-  {
-    width: 25vw;
-    height: 35vh;
-    position: relative;
-  }
-  #background
-  {
-    width: 25vw;
-    height: 35vh;
-    position: relative;
-    
-  }
-  .containeradd
-  {
-   position: absolute;
-  }
-  #cultist1
-  {
-    width: 25vw;
-    height: 35vh;
-    position: relative;
-    
-  }
-  #cultist2
-  {
-    width: 25vw;
-    height: 35vh;
-    position: relative;
-  }
-                     
-  #demon
-  {
-    width: 25vw;
-    height: 25vh;
-  }
-                   /*image style for carousel on world page*/
-  #floor1
-  {
-    width: 35vw;
-    height: 50vh;
-  }
-  #floor2
-  {
-    width: 35vw;
-    height: 50vh;
-  }
-  #floor3
-  {
-    width: 35vw;
-    height: 50vh;
-  }
-  #junky
-  {
-    width: 45vw;
-    height: 50vh;
-  }
-  #psycho
-  {
-    width: 40vw;
-    height:50vh;
-  }
-  #trapper
-  {
-    width: 45vw;
-    height: 50vh;
-  }
-                            /*containers for carousel on world page*/
-  .con2
-{
-  width: 750px;
-  height: 400px;
-  left: 550px;
-  
-}
-.con3
-{
-  width: 750px;
-  height: 200px;
-  bottom: 500px;
+main { position: relative; z-index: 1; }
 
+h1, h2, h3, h4, p, li, dt, dd, figcaption, .card-text {
+  color: antiquewhite;
+  font-family: "Oswald", "Courier New", Courier, monospace;
 }
-                            /*animation for progress bar*/
-@keyframes percentanimation
-{
-   from{width: 0%;}
-   to{width: 75%;}  
-}
-@keyframes percentanimation2
-{
-   from{width: 0%;}
-   to{width: 50%;}  
-}
-@keyframes percentanimation3
-{
-   from{width: 0%;}
-   to{width: 65%;}  
-}
-@keyframes percentanimation4
-{
-   from{width: 0%;}
-   to{width: 45%;}  
-}
-                            /*fill bar for progress bar*/
-.progress-bar1
-{
 
-  animation-name: percentanimation;
-  background-color: aqua;
-  width: 75%;
-  height: 1vh;
-  animation-duration: 4s;
-  
-}
-.progress-bar2
-{
-  width: 50%;
-  height: 1vh;
-  background-color: aqua;
-  animation-name: percentanimation2;
-  animation-duration: 4s;
+a { color: aqua; }
+a:hover { color: #fff; }
 
-}
-.progress-bar3
-{
-  width:65%;
-  background-color: aqua;
-  animation-name: percentanimation3;
-  animation-duration: 4s;
-  height: 1vh;
-}
-.progress-bar4
-{
-  width: 45%;
-  background-color: aqua;
-  animation-name: percentanimation4;
-  animation-duration: 4s;
-  height: 1vh;
-}
-                              /*back bar for progress bar*/
-.progress1
-{
-  width: 50vw;
-  height: 1vh;
-  background-color: white;
-  left: 30vw;
-  top: 20vh;
-  position: absolute;
-}
-.progress2
-{
-  width: 50vw;
-  background-color: white;
-  left: 20vw;
-  top: 40vh;
-  height: 1vh;
-  position: absolute;
-}
-.progress3
-{
-  width: 50vw;
-  background-color: white;
-  left: 30vw;
-  top: 60vh;
- height: 1vh;
+.navbar { background: #111; position: relative; z-index: 2; }
 
+/* ---- rain ---- */
+.rain {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+.rain i {
   position: absolute;
+  top: 0;
+  height: 120px;
+  border-radius: 0 0 999px 999px;
+  animation: fall 5s linear infinite;
 }
-.progress4
-{
-  height: 1vh;
-  width: 50vw;
-  background-color: white;
-  left: 20vw;
-  top: 80vh;
-  position: absolute;
+@keyframes fall {
+  from { transform: translateY(-120px); }
+  to   { transform: translateY(calc(100vh + 120px)); }
 }
-                          /*animations for percentage text*/
-@keyframes txt1move
-{
-  from{right: 0px;}
-  to{right: 30px;}
+@media (prefers-reduced-motion: reduce) {
+  .rain { display: none; }
 }
-@keyframes txt2move
-{
-  from{right: 0px;}
-  to{right: 60px;}
-}
-@keyframes txt3move
-{
-  from{right: 0px;}
-  to{right: 30px;}
-}
-@keyframes txt4move
-{
-  from{right: 0px;}
-  to{right: 60px;}
-}
-                      /*percentage text for skill menu*/
-.txt1
-{
-  animation-name: txt1move;
-  animation-duration: 3s;
-  position: absolute;
-  right: 30px;
-  margin-top: 0px;
-}
-.txt2
-{
-  animation-name: txt2move;
-  animation-duration: 3s;
-  position: absolute;
-  right: 60px;
-  margin-top: 0px
-}
-.txt3
-{
-  animation-name: txt3move;
-  animation-duration: 3s;
-  position: absolute;
-  right: 30px;
-  margin-top: 0px
 
-}
-.txt4
-{
-  animation-name: txt4move;
-  animation-duration: 3s;
-  position: absolute;
-  right: 60px;
-  margin-top: 0px
-}  
-                          /* animations for skill text*/
-@keyframes skill1move
-{
-  from{margin-left: 0px;}
-  to{ margin-left:  30px;}
-}
-@keyframes skill2move
-{
-  from{margin-left: 0px;}
-  to{margin-left: 30px;}
-}
-@keyframes skill3move
-{
-  from{margin-left: 0px;}
-  to{margin-left: 30px;}
-}
-@keyframes skill4move
-{
-  from{margin-left: 0px;}
-  to{margin-left: 30px;}
-}
-                          /* skill text for skill menu*/
-.skill1
-{
-  animation-name: skill1move;
-  animation-duration: 3s;
-  position: absolute;
-  margin-left: 30px;
-  margin-top: 0px;
-}
-.skill2
-{
-  animation-name: skill2move;
-  animation-duration: 3s;
-  position: absolute;
-  margin-left: 30px;
-  margin-top: 0px;
-}
-.skill3
-{
-  animation-name: skill3move;
-  animation-duration: 3s;
-  position: absolute;
-  margin-left: 30px;
-  margin-top: 0px;
-}
-.skill4
-{
-  animation-name: skill4move;
-  animation-duration: 3s;
-  position: absolute;
-  margin-left: 30px;
-  margin-top: 0px;
-}
+/* ---- projects ---- */
+.project-img { height: 220px; object-fit: cover; }
+.card .card-title, .card .card-text { color: antiquewhite; }
+
+/* ---- additional work ---- */
+.work-img { max-height: 280px; object-fit: contain; }
+
+/* ---- world building ---- */
+.world-carousel { max-width: 800px; }
+.world-img { height: 50vh; object-fit: contain; background: #111; }
+
+/* ---- skills ---- */
+.skills-wrap { max-width: 700px; }
+.progress { height: 10px; background: #fff; }
+.skill-bar { background-color: aqua; animation: grow 3s ease-out; }
+@keyframes grow { from { width: 0; } }
+
+/* ---- expertise / contact ---- */
+.expertise-list { max-width: 700px; }
+.contact-list { max-width: 800px; }

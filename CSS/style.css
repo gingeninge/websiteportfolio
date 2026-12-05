@@ -6,17 +6,37 @@ body {
   min-height: 100vh;
 }
 
-main { position: relative; z-index: 1; }
+main {
+  position: relative;
+  z-index: 1;
+}
 
-h1, h2, h3, h4, p, li, dt, dd, figcaption, .card-text {
+h1,
+h2,
+h3,
+h4,
+p,
+li,
+dt,
+dd,
+figcaption,
+.card-text {
   color: antiquewhite;
   font-family: "Oswald", "Courier New", Courier, monospace;
 }
 
-a { color: aqua; }
-a:hover { color: #fff; }
+a {
+  color: aqua;
+}
+a:hover {
+  color: #fff;
+}
 
-.navbar { background: #111; position: relative; z-index: 2; }
+.navbar {
+  background: #111;
+  position: relative;
+  z-index: 2;
+}
 
 /* ---- rain ---- */
 .rain {
@@ -34,33 +54,70 @@ a:hover { color: #fff; }
   animation: fall 5s linear infinite;
 }
 @keyframes fall {
-  from { transform: translateY(-120px); }
-  to   { transform: translateY(calc(100vh + 120px)); }
+  from {
+    transform: translateY(-120px);
+  }
+  to {
+    transform: translateY(calc(100vh + 120px));
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  .rain { display: none; }
+  .rain {
+    display: none;
+  }
 }
 
 /* ---- projects ---- */
-.project-img { height: 220px; object-fit: cover; }
-.card .card-title, .card .card-text { color: antiquewhite; }
+.project-img {
+  height: 220px;
+  object-fit: cover;
+}
+.card .card-title,
+.card .card-text {
+  color: antiquewhite;
+}
 
 /* ---- additional work ---- */
-.work-img { max-height: 280px; object-fit: contain; }
+.work-img {
+  max-height: 280px;
+  object-fit: contain;
+}
 
 /* ---- world building ---- */
-.world-carousel { max-width: 800px; }
-.world-img { height: 50vh; object-fit: contain; background: #111; }
+.world-carousel {
+  max-width: 800px;
+}
+.world-img {
+  height: 50vh;
+  object-fit: contain;
+  background: #111;
+}
 
 /* ---- skills ---- */
-.skills-wrap { max-width: 700px; }
-.progress { height: 10px; background: #fff; }
-.skill-bar { background-color: aqua; animation: grow 3s ease-out; }
-@keyframes grow { from { width: 0; } }
+.skills-wrap {
+  max-width: 700px;
+}
+.progress {
+  height: 10px;
+  background: #fff;
+}
+.skill-bar {
+  background-color: aqua;
+  animation: grow 3s ease-out;
+}
+@keyframes grow {
+  from {
+    width: 0;
+  }
+}
 
 /* ---- expertise / contact ---- */
-.expertise-list { max-width: 700px; }
-.contact-list { max-width: 800px; }
+.expertise-list {
+  max-width: 700px;
+}
+.contact-list {
+  max-width: 800px;
+}
 
 .carousel .project-img {
   height: auto;

@@ -70,3 +70,9 @@ a:hover { color: #fff; }
 .carousel video.project-img {
   object-fit: contain;
 }
+.jam-img {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  background: #000;
+}

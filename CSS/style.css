@@ -61,3 +61,12 @@ a:hover { color: #fff; }
 /* ---- expertise / contact ---- */
 .expertise-list { max-width: 700px; }
 .contact-list { max-width: 800px; }
+
+.carousel .project-img {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.carousel video.project-img {
+  object-fit: contain;
+}
